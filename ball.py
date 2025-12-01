@@ -8,13 +8,10 @@ import game_framework
 from state_machine import StateMachine
 
 class Ball:
-    def __init__(self):
+    def __init__(self, x, y):
 
-        self.font = load_font('ENCR10B.TTF', 16)
-
-        # self.x, self.y = get_canvas_width() / 2, get_canvas_height() / 2
-        self.x = common.court.w // 2
-        self.y = common.court.h // 2
+        self.x = x
+        self.y = y
         self.image = load_image('ball21x21.png')
 
 
@@ -26,11 +23,11 @@ class Ball:
 
 
     def draw(self):
-        pass
+        self.image.draw(self.x, self.y)
 
     # fill here
     def get_bb(self):
-        return self.x - 20, self.y - 50, self.x + 20, self.y + 50
+        return self.x - 20, self.y - 20, self.x + 20, self.y + 20
 
     def handle_collision(self, group, other):
         pass
