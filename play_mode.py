@@ -27,6 +27,8 @@ def init():
     common.court = Court()
     game_world.add_object(common.court, 0)
 
+
+
     common.boy = Boy()
     game_world.add_object(common.boy, 1)
 
